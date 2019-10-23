@@ -1,1 +1,1 @@
-Welcome to the AE-group-project wiki!
+Welcome to the Spicy Salmon Project wiki!
