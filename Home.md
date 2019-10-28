@@ -1,3 +1,3 @@
 Welcome to the Spicy Salmon Project wiki!
 
-_Project Proposal_
+Read the [Project Proposal](Project_Proposal.md "Project Proposal")
