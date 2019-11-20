@@ -1,1 +1,61 @@
-will copy from google doc
+### Project: Spicy Salmon
+
+# An Analysis of the Declining Size of Salmon
+
+#### Team Members:
+Aarushi Bhatnagar  
+Rebecca Klein  
+Nitidh Lamsam  
+Nahom Abi
+
+##### Affiliation
+Info-201: Technical Foundations of Informatics  
+The Information School  
+University of Washington  
+Autumn 2019
+
+### Problem situation
+> Salmon are decreasing in size and living shorter lives in the Pacific Northwest, most prevalently in Alaska. Their smaller size also means laying fewer eggs, decreasing the size of the whole population. The stakeholders are the Alaskan residents for whom salmon is a large part of their diet, the fishermen, who lose profits from the decrease in total pounds of fish they catch, and the entire world who’s ecosystem is being affected by the change. There has to be a balance between catching enough salmon to eat or make a living, and leaving enough salmon to stop the decrease of the population. There is also a tension between those who put more emphasis on the world and the salmon’s health and those who have more of a monetary interest in selling the fish.  
+>  
+> This is important to us, because salmon are a big part of Seattle and the Pacific Northwest. We have the Ballard Locks, where you can see the salmon ladder. We have the Pike’s Place Fish Market, where you can see the fishmongers throwing the fish. Salmon is also a common meal in Seattle, as we have lots of fresh Salmon coming in from the nearby fishing. Because of all this, the decreasing size of salmon will have a large effect on our lives, so we want to investigate what exactly is causing this change.
+
+###### What is the problem?
+> The primary problem this dataset addresses is the decreasing size of salmon (Chinook (also known as king), coho (silver), chum (dog), and sockeye (red)) in Alaska. The decreasing size of salmon is impacting subsistence users, commercial fishermen, and ecosystem in a negative way. This reducing size means less food for people, less weight per salmon for commercial fishermen, and less nutrients in the ecosystem.The two main reasons for the reducing size of salmon may be that this may be their inability to acquire food at sea or their return at younger ages from the sea.
+
+###### Why does it matter?
+> The decreasing size of salmon is primarily impacting Alaska’s people, economy, and ecosystems. The subsistence users are catching the same number of salmon, but smaller in size, and are thus facing a reduction of nutrients, protein, and calories, which significantly impact their daily health. The commercial fishermen are losing profit as fish with less meet cannot be processed into high value products. Additionally, key aspects of Alaska’s ecosystems that rely on salmon nutrients are facing issues. The animals that rely on a salmon diet are getting less food and nutrients and most significantly smaller salmon are laying fewer eggs – thus reducing the overall salmon population.
+
+###### How will it be addressed?
+> Through the analysis of the salmon dataset, we plan to pinpoint some of the reasons for the reducing size of the salmon. We will need to mutate the data to get the exact information in the form we need. We will also be joining two data sets. We will be using scatter plots when looking at change over time, and _______. The audience for our work is anyone who is interested in the reducing size of salmon and wondering what can be done about it.
+
+###### Research Questions
+* How much are salmon decreasing in size?
+* How much is the change in the age salmon are when returning to freshwater affecting the size of salmon?
+* How is the amount of salmon being harvested affecting the size of salmon?
+
+###### Possible Data Sets
+> The firstdata set we retrieved is the [Chinook salmon age, sex, and length data from major rivers in Southeast Alaska, from 1988-2017](https://knb.ecoinformatics.org/view/doi:10.5063/F11R6NSS). The data has 65,534 samples available (rows) and 16 columns of information.
+
+###### Information Visualizations
+> In order to see how much salmon are changing in size over time, we used a line graph. We averaged the length for each year so that there is one numeric (ratio) value for each year (numeric interval). This is so that we can look at the overall change easier than we would in a scatter plot. We also chose a line graph over a bar chart because the length is not a frequency. We also added capabilities to split up by sex or by river, to get more specific information.  
+>  
+>  When exploring how much the change in the age salmon are when returning to freshwater is affecting the size of salmon, we used ___  
+>   
+> When looking at how the amount of salmon being harvested is affecting the size of salmon, we used ____
+
+### Technical description of Shiny application
+
+### Conclusion
+
+### Acknowledgements
+
+### References
+[State of Alaska's Salmon and People](https://knb.ecoinformatics.org/portals/SASAP/Topics#thedecliningsizeandageofsalmon)  
+[PBS - Shrinking Salmon](https://www.pbs.org/wgbh/evolution/library/10/3/l_103_02.html)  
+[Demographic changes in Chinook salmon across the Northeast Pacific Ocean](https://onlinelibrary.wiley.com/doi/full/10.1111/faf.12272)
+
+### Appendix 1: Data Dictionary
+
+### Appendix 2: Reflections
+
+### Appendix 3: Use of Envisioning Cards
