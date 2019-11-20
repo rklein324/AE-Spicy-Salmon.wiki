@@ -1,6 +1,6 @@
 Welcome to the Project: Spicy Salmon wiki!
 
-See our [website!](https://rklein.shinyapps.io/ae-spicy-salmon/)
+See our [website](https://rklein.shinyapps.io/ae-spicy-salmon/)!
 
 Read the [Technical Report](https://github.com/rklein324/AE-Spicy-Salmon/wiki/Technical-Report)
 
