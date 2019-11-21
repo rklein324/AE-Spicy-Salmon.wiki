@@ -45,9 +45,27 @@ Autumn 2019
 
 ### Technical description of Shiny application
 
+> Before we started coding, we wanted to come up with a development process that will:
+> 1) minimize the number of merge conflicts, 
+> 2) enable us to iterate quickly, and 
+> 3) make it easy to modify a component without breaking the rest of the application. After some discussion, we came up with the following structure.
+
+> We downloaded the datasets in CSV format and put them in a folder called data. No R file should exist in that folder. We created a folder called analysis to store R files that work directly with dataframes. All the data loading, cleaning, experimentation, and manipulation is done by scripts in this folder. We plan to investigate the reason for the reducing size of salmon with these analysis scripts.
+
+> In terms of library usage, we stuck with the ones we were familiar with and well-documented libraries which include the following:
+> * _dplyr_: for data loading and dataframe manipulation
+> * _plotly_ and ggplot2: for graph manipulation
+> * _stringr_: for string manipulation
+
+> The Shiny app’s entry point is app.R with app_ui.R handling the user interface and app_server.R containing the server. We split up the pages by individual files (i.e. one R script for a page) and put those scripts in a folder called pages. We, then, sourced each page in app_ui.R. That way, each of us can work on individual pages without getting in each other's way. It also helped modularize the application since the UI logic of each page is separate. Because the server is responsible for processing user input and giving appropriate data, it sources scripts in the analysis directory mentioned earlier. On the contrary, the UI has no access to the dataframes.
+
+
 ### Conclusion
 
 ### Acknowledgements
+
+> We would like to thank the Alaska Department of Fish and Game for collecting the dataset! Without their work, this project would not have been possible.
+
 
 ### References
 [State of Alaska's Salmon and People](https://knb.ecoinformatics.org/portals/SASAP/Topics#thedecliningsizeandageofsalmon)  
