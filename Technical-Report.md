@@ -78,7 +78,7 @@ Why was it created?
 > It was created to show the history of the harvest of salmon from 1975-2013, and able to convert to the number of pounds and estimated ex vessel value.
 
 Where did you access it?
-> We retrieved this data from the knb website: https://www.adfg.alaska.gov/index.cfm?adfg=commercialbyfisherysalmon.salmon_combined_historical
+> We retrieved this data from the Official Alaska State website: https://www.adfg.alaska.gov/index.cfm?adfg=commercialbyfisherysalmon.salmon_combined_historical
 
 What represents an observation?
 > The table shows the year and the number of fish harvested as well as the number of pounds and estimated ex vessel value. 
