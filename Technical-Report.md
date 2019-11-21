@@ -63,7 +63,7 @@ Autumn 2019
 
 ### Acknowledgements
 
-> We would like to thank the Alaska Department of Fish and Game for collecting the data sets! Without their work, this project would not have been possible.
+> We would like to thank the _Alaska Department of Fish and Game_ for collecting the data sets! Without their work, this project would not have been possible.
 
 ### References
 [State of Alaska's Salmon and People](https://knb.ecoinformatics.org/portals/SASAP/Topics#thedecliningsizeandageofsalmon)  
