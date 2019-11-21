@@ -34,7 +34,68 @@ Autumn 2019
 * How is the amount of salmon being harvested affecting the size of salmon?
 
 ### The Data Sets
-> The first data set we retrieved is the [Chinook salmon age, sex, and length data from major rivers in Southeast Alaska, from 1988-2017](https://knb.ecoinformatics.org/view/doi:10.5063/F11R6NSS). The data has 65,534 samples available (rows) and 16 columns of information.
+**FIRST DATASET**
+
+Name of data set
+> The first data set we found is the size and age of the salmon: Metadata: Chinook salmon age, sex, and length data from major rivers in Southeast Alaska, 1988-2017. 
+  
+Who creates it?
+> The creator of this data is the Alaska Department of Fish and Game, Division of Commercial Fisheries, Southeast Region and Bert Lewis.
+
+Why was it created?
+It was created to see the Chinook salmon age, sex, and length data from major rivers in Southeast Alaska, between 1988-2017. These data can help researchers estimate population growth rates, age-class distribution and population demographics. Knowing population demographics, growth rates and trends is particularly valuable to fisheries managers who must perform population assessments to inform management decisions.
+
+Where did you access it?
+We retrieved this data from the knb website: https://knb.ecoinformatics.org/view/doi:10.5063/F11R6NSS
+
+What represents an observation?
+This table shows the length of the salmon observed from 4 different rivers with a variety of age, sex, year, and date. 
+
+What variables does each observation have?
+Sample date, year, location, species, sex, length, cardNo, fishNum, SASAP.Region, District, Sub.District, ASL Project Type, Fresh water age, Salt water age, sub system, and source.
+
+How big is the data set?
+The data has 65,534 samples available (rows) and 16 columns of information.
+
+Strengths and weaknesses (reference envisioning cards)
+
+How you organized, cleaned, reshaped
+We decided to only take the date, year, species, sex, length, and age into consideration as we believe that these variables are essential for our findings. We would drop the columns that have no value, for example, species.
+
+How missing values are handled
+We decided to ignore all the “N/A” data in the table by filtering out the columns with all the important information first, and then drop the N/A.
+
+SECOND DATASET
+
+Name of data set
+The second data set we found is the All Salmon Species Combined Historical Harvest Rankings 
+  
+Who creates it?
+The creator of this data is the Alaska Department of Fish and Game (ADF&G).
+
+Why was it created?
+It was created to show the history of the harvest of salmon from 1975-2013, and able to convert to the number of pounds and estimated ex vessel value.
+
+Where did you access it?
+We retrieved this data from the knb website: https://www.adfg.alaska.gov/index.cfm?adfg=commercialbyfisherysalmon.salmon_combined_historical
+
+What represents an observation?
+The table shows the year and the number of fish harvested as well as the number of pounds and estimated ex vessel value. 
+
+What variables does each observation have?
+Year, the number of fish, pounds, estimated ex vessel value (nominal)
+
+How big is the data set?
+The data has 44 samples available (rows) and 4 columns of information.
+
+Strengths and weaknesses (reference envisioning cards)
+
+How you organized, cleaned, reshaped
+Since our data is relatively small (with only four columns), we did not have to organize or reshape anything.  
+
+How missing values are handled
+There are no missing values in the data.
+
 
 ### Information Visualizations
 > In order to see how much salmon are changing in size over time, we used a line graph. We averaged the length for each year so that there is one numeric (ratio) value for each year (numeric interval). This is so that we can look at the overall change easier than we would in a scatter plot. We also chose a line graph over a bar chart because the length is not a frequency. We also added capabilities to split up by sex or by river, to get more specific information.  
