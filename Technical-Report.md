@@ -138,4 +138,4 @@ Autumn 2019
 ### Appendix 2: Reflections
 
 ### Appendix 3: Use of Envisioning Cards
-> We used the envisioning cards about stakeholders to fully understand everyone who might be impacted by the reduction in salmon size. We also saw through the envisioning cards how the different political stances could impact the problem situation.
+> We used the envisioning cards about stakeholders to fully understand everyone who might be impacted by the reduction in salmon size. We also saw through the envisioning cards how the different political stances could impact the problem situation. We also used the envisioning cards to clarify some of the strengths and weaknesses of our data sets.
