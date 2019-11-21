@@ -26,7 +26,7 @@ Autumn 2019
 > The decreasing size of salmon is primarily impacting Alaska’s people, economy, and ecosystems. The subsistence users are catching the same number of salmon, but smaller in size, and are thus facing a reduction of nutrients, protein, and calories, which significantly impact their daily health. The commercial fishermen are losing profit as fish with less meet cannot be processed into high value products. Additionally, key aspects of Alaska’s ecosystems that rely on salmon nutrients are facing issues. The animals that rely on a salmon diet are getting less food and nutrients and most significantly smaller salmon are laying fewer eggs – thus reducing the overall salmon population.
 
 ##### How will it be addressed?
-> Through the analysis of the salmon data set, we plan to pinpoint some of the reasons for the reducing size of the salmon. We will need to mutate the data to get the exact information in the form we need. We will also be joining two data sets. We will be using scatter plots when looking at change over time, and _______. The audience for our work is anyone who is interested in the reducing size of salmon and wondering what can be done about it.
+> Through the analysis of the salmon data sets, we plan to pinpoint some of the reasons for the reducing size of the salmon. We will need to mutate the data to get the exact information in the form we need. We will also be joining two data sets. We will be using line graphs as all our charts will be looking at how one value changes over time. The audience for our work is anyone who is interested in the reducing size of salmon and wondering what can be done about it.
 
 ### Research Questions
 * How much are salmon decreasing in size?
@@ -39,9 +39,9 @@ Autumn 2019
 ### Information Visualizations
 > In order to see how much salmon are changing in size over time, we used a line graph. We averaged the length for each year so that there is one numeric (ratio) value for each year (numeric interval). This is so that we can look at the overall change easier than we would in a scatter plot. We also chose a line graph over a bar chart because the length is not a frequency. We also added capabilities to split up by sex or by river, to get more specific information.  
 >  
->  When exploring how much the change in the age salmon are when returning to freshwater is affecting the size of salmon, we used ___  
->   
-> When looking at how the amount of salmon being harvested is affecting the size of salmon, we used ____
+> When exploring how much the change in the age salmon are when returning to freshwater is affecting the size of salmon, we used a line graph as well. We averaged the age per year and had a similar plot as the one described above.  
+>  
+> When looking at how the amount of salmon being harvested is affecting the size of salmon, we used a line graph looking at the amount of fish harvested over time. The data only had one point per year, so it is again a numeric ratio on the y-axis and a numeric interval on the x-axis, making this the perfect plot for viewing a trend over time. Because there was data for different types of salmon, there is a line for each with an option to select which species of salmon to show. We also allowed the user to choose what measurement of harvesting they want to look at, and the time frame to view.
 
 ### Technical description of Shiny application
 
@@ -59,13 +59,11 @@ Autumn 2019
 
 > The Shiny app’s entry point is app.R with app_ui.R handling the user interface and app_server.R containing the server. We split up the pages by individual files (i.e. one R script for a page) and put those scripts in a folder called pages. We, then, sourced each page in app_ui.R. That way, each of us can work on individual pages without getting in each other's way. It also helped modularize the application since the UI logic of each page is separate. Because the server is responsible for processing user input and giving appropriate data, it sources scripts in the analysis directory mentioned earlier. On the contrary, the UI has no access to the dataframes.
 
-
 ### Conclusion
 
 ### Acknowledgements
 
-> We would like to thank the Alaska Department of Fish and Game for collecting the dataset! Without their work, this project would not have been possible.
-
+> We would like to thank the Alaska Department of Fish and Game for collecting the data sets! Without their work, this project would not have been possible.
 
 ### References
 [State of Alaska's Salmon and People](https://knb.ecoinformatics.org/portals/SASAP/Topics#thedecliningsizeandageofsalmon)  
