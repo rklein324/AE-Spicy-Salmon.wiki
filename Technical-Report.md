@@ -60,6 +60,7 @@ Autumn 2019
 > The Shiny app’s entry point is app.R with app_ui.R handling the user interface and app_server.R containing the server. We split up the pages by individual files (i.e. one R script for a page) and put those scripts in a folder called pages. We, then, sourced each page in app_ui.R. That way, each of us can work on individual pages without getting in each other's way. It also helped modularize the application since the UI logic of each page is separate. Because the server is responsible for processing user input and giving appropriate data, it sources scripts in the analysis directory mentioned earlier. On the contrary, the UI has no access to the dataframes.
 
 ### Conclusion
+> One of the main strengths of our project is that our data clearly shows a change over time. This concretely shows that salmon size is reducing, and thus we can further correlate age and harvesting to the size. Another strength of our project is the visualizations that help the viewers better understand and comprehend the change (we will be refining this before the final deliverable). One of the main lessons we learned is the importance of a correct data set that showed a change over time. If a data set did not have a large range of time, it became less reliable in terms of showing concrete changes. We also learned the strengths and weaknesses of the different visualization methods. In the future, we would like to pursue research on the reduction of salmon food in the water bodies where salmon are most commonly found.
 
 ### Acknowledgements
 
@@ -75,3 +76,4 @@ Autumn 2019
 ### Appendix 2: Reflections
 
 ### Appendix 3: Use of Envisioning Cards
+> We used the envisioning cards about stakeholders to fully understand everyone who might be impacted by the reduction in salmon size. We also saw through the envisioning cards how the different political stances could impact the problem situation.
