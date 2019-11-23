@@ -155,9 +155,9 @@ Autumn 2019
 **SECOND DATA SET: HARVESTING**
 * Year: the year of the observation (interval)
 * SpeciesCommon: the species (chinook, sockeye, coho, chum, and pink salmon) of the sampled fish (nominal)
-* EstimatedExvesselValue: ???
-* NumberOfFish: the number of fish harvested that year of that species (ratio)
-* Pounds: the pounds of fish harvested that year of that species (ratio)
+* EstimatedExvesselValue: estimated revenue from sales in USD (ratio)
+* NumberOfFish: the number of fish harvested (ratio)
+* Pounds: the pounds of fish harvested (ratio)
 
 ### Appendix 2: Reflections
 
