@@ -75,7 +75,7 @@ Autumn 2019
 > The creator of this data is the Alaska Department of Fish and Game (ADF&G).
 
 ##### Why was it created?
-> It was created to show the history of the harvest of salmon from 1975-2013, and able to convert to the number of pounds and estimated ex vessel value.
+> It was created to show the history of the harvest of salmon from 1975-2018, and able to convert to the number of pounds and estimated ex vessel value.
 
 ##### Where did you access it?
 > We retrieved this data from the Official Alaska State website: https://www.adfg.alaska.gov/index.cfm?adfg=commercialbyfisherysalmon.salmon_combined_historical
@@ -134,8 +134,44 @@ Autumn 2019
 [Demographic changes in Chinook salmon across the Northeast Pacific Ocean](https://onlinelibrary.wiley.com/doi/full/10.1111/faf.12272)
 
 ### Appendix 1: Data Dictionary
+**FIRST DATA SET: SIZE AND AGE**
+* sampleDate: the date the observation was collected (interval)
+* sampleYear: the year the observation was collected (interval)
+* Location: the river (Chilkat, Stikine, Taku, or Unuk) the sampled fish was collected from (nominal)
+* Species: the species (chinook) of the sampled fish (nominal)
+* Sex: the sex (male or female) of the sampled fish (nominal)
+* Length: the length of the sampled fish in millimeters (ratio)
+* cardNo: the card number where the sample was recorded (nominal)
+* fishNum: the fish number on card where the sample was recorded (nominal)
+* SASAP.Region: the SASAP region (Southeast) where the fish was sampled (nominal)
+* District: the commercial fishing district the fish was sampled in (nominal)
+* Sub.District: the commercial fishing sub-district the fish was sampled in (nominal)
+* ASLProjectType: the project type (escapement) the sample came from (nominal)
+* Fresh.Water.Age: the number of years the fish spent in fresh water before migrating to sea (interval)
+* Salt.Water.Age: the number of years the fish spent in the ocean before returning to spawn (interval)
+* subSystem: the sub-location where the fish was sampled (nominal)
+* Source: the source (ADFG Southeast) of the data (nominal)
+
+**SECOND DATA SET: HARVESTING**
+* Year: the year of the observation (interval)
+* SpeciesCommon: the species (chinook, sockeye, coho, chum, and pink salmon) of the sampled fish (nominal)
+* EstimatedExvesselValue: ???
+* NumberOfFish: the number of fish harvested that year of that species (ratio)
+* Pounds: the pounds of fish harvested that year of that species (ratio)
 
 ### Appendix 2: Reflections
+
+##### Aarushi Bhatnagar
+> 
+
+##### Rebecca Klein
+> 
+
+##### Nitidh Lamsam
+> 
+
+##### Nahom Abi
+> 
 
 ### Appendix 3: Use of Envisioning Cards
 > We used the envisioning cards about stakeholders to fully understand everyone who might be impacted by the reduction in salmon size. We also saw through the envisioning cards how the different political stances could impact the problem situation. We also used the envisioning cards to clarify some of the strengths and weaknesses of our data sets.
