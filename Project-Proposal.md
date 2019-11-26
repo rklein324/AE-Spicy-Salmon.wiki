@@ -1,4 +1,4 @@
-### Project: Spicy Salmon
+### Project: Shrinking Salmon
 
 # An Analysis of the Declining Size and Age of Salmon
 
