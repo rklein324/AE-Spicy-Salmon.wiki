@@ -1,4 +1,4 @@
-Welcome to the Project: Spicy Salmon wiki!
+Welcome to the Project: Shrinking Salmon wiki!
 
 See our [website](https://rklein.shinyapps.io/ae-spicy-salmon/)!
 
