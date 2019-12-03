@@ -165,7 +165,7 @@ Autumn 2019
 > 
 
 ##### Rebecca Klein
-> 
+> Through this project, I learned a lot about data wrangling and what steps you must take in order to get the output you want. I also learned about how to work as a group and deal with merge conflicts. It was extremely satisfying once I was able to get the data where I wanted it, but the process was often frustrating. It was also difficult finding the data sets needed to show the reasons for the reducing size of salmon. In the future, I would probably spend more time doing research and finding data sets so that I can develop a robust understanding of the problem. This project has helped me think about data and programming in a better way and will help me towards my goal of becoming a data scientist.
 
 ##### Nitidh Lamsam
 > 
